@@ -30,12 +30,11 @@ máscara de registros defeituosos; o desempenho de cada LLM (`gemma2:9b`, `llama
 | Caminho | Conteúdo |
 |---|---|
 | `notebook.ipynb` | Pipeline completo: meta-features, baselines, abordagens A1/A2, comparação das 16 combinações, importância e leave-one-parent-out |
+| `notebook_combos.ipynb` | Comparação sistemática e controlada de cada combinação Abordagem × Modelo × conjunto de meta-features sob a mesma avaliação LOO honesta |
 | `src/sources.py` | Seleciona a matriz de desempenho a carregar |
-| `dataset/` | Caches: `meta_dataset.csv`, `meta_features_geo.csv`, `meta_features_extra.csv`, `llm_performances.csv` |
-| `report/` | Artigo SBC (`relatorio.pdf`) e slides (`slides.pdf`) com fontes LaTeX |
+| `dataset/` | Caches: `meta_dataset.csv`, `meta_features.csv`, `meta_features_geo.csv`, `meta_features_extra.csv`, `llm_performances.csv` |
 | `vendor/llm-comparison/` | Pipeline de nível base que gera a matriz de F1 dos LLMs |
-| `docs/` | Documentos de referência (landmarkers, melhorias do metamodelo, etc.) |
-| `results/` | Saídas de avaliação (`meta_eval.csv`, `src_per_task.csv`) |
+| `results/` | Saídas de avaliação (`meta_eval.csv`, `src_per_task.csv`, `summary_*.csv`, `plots/`) |
 
 ## Como rodar
 
