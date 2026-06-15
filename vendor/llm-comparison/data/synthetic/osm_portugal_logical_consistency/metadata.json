@@ -1,0 +1,36 @@
+{
+  "name": "osm_portugal_logical_consistency",
+  "parent_dataset": "osm_portugal",
+  "dimension": "logical_consistency",
+  "subtype": null,
+  "seed": 42,
+  "pollution_rate": 0.2,
+  "n_rows": 100,
+  "n_corrupted": 20,
+  "id_col": "id",
+  "thematic_cols": [
+    "highway"
+  ],
+  "temporal_cols": [],
+  "required_cols": [
+    "id",
+    "highway",
+    "geometry"
+  ],
+  "thematic_vocab": {
+    "highway": [
+      "motorway",
+      "trunk",
+      "primary",
+      "secondary",
+      "tertiary",
+      "residential",
+      "service",
+      "unclassified",
+      "footway",
+      "cycleway"
+    ]
+  },
+  "crs": "EPSG:4326",
+  "description": "OSM Portugal roads (LineStrings, highway classification)."
+}

@@ -1,0 +1,5 @@
+Task,Best clf (true),Perf of best clf (true),Best clf (pred),Perf of best clf (pred),Top-rank Correct
+osm_delaware__completeness,gemma2:9b,0.9523809523809524,gemma2:9b,0.9523809523809524,1
+osm_delaware__logical_consistency,llama3.1:8b,0.6206896551724138,gemma2:9b,0.5945945945945946,0
+osm_delaware__positional_accuracy,llama3.1:8b,0.4333333333333333,gemma2:9b,0.1818181818181818,0
+osm_delaware__thematic_accuracy,gemma2:9b,0.0952380952380952,gemma2:9b,0.0952380952380952,1

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Notebooks may embed large outputs; keep them, but ignore stray exports
+*.nbconvert.ipynb
+
+tmp/
+
+# Vendored llm-comparison: keep source, result matrices and the lightweight
+# synthetic bundles (3 MB); exclude only the heavy regenerable caches:
+# raw parent datasets (~3 GB), raw LLM JSON outputs (~90 MB), wave dumps.
+vendor/llm-comparison/data/*
+!vendor/llm-comparison/data/synthetic
+vendor/llm-comparison/results/**/raw.json
+vendor/llm-comparison/results/metalearning_wave*/
+vendor/llm-comparison/results/meta_par/
+# Markdowns e relatorios (drafts/documentacao/gerados), exceto READMEs
+*.md
+!README.md
+report/

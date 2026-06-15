@@ -1,0 +1,21 @@
+# Core meta-learning pipeline
+numpy
+pandas
+scikit-learn
+scipy
+
+# Meta-feature extraction
+pymfe
+
+# Geospatial data loading (vendored synthetic datasets are GeoParquet)
+geopandas
+shapely
+pyarrow
+
+# Plotting
+matplotlib
+seaborn
+
+# Notebook
+jupyterlab
+nbformat
