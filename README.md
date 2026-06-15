@@ -66,13 +66,7 @@ re-extração, há flags `FORCE_REEXTRACT*` nas células dos Passos 2 (pymfe), 3
 2. **Geoespaciais e de qualidade**: densidade espacial, Moran's I dos defeitos, taxa de poluição,
    entropia da máscara, complexidade da geometria.
 3. **Dificuldade / landmarkers**: F1 de classificadores baratos detectando o defeito, mais medidas
-   de detectabilidade (ver `docs/landmarkers_dificuldade.md`).
-
-## Relatório
-
-O artigo completo (modelo SBC) está em `report/relatorio.pdf` e os slides em `report/slides.pdf`.
-Os fontes LaTeX e as figuras ficam em `report/` (pasta ignorada pelo git; compilável com
-`tectonic relatorio.tex`).
+   de detectabilidade.
 
 ## Limites conhecidos
 
